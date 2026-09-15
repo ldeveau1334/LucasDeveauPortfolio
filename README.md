@@ -1,4 +1,4 @@
-# LucasDeveauPortfolio
+# Lucas Deveau Portfolio
 Lucas Deveau | CS @ Indiana University (AI Focus) | Class of 2028
 
 I'm a Computer Science student specializing in Artificial Intelligence with a minor in Finance. My work sits at the intersection of data, markets, and machine learning — I enjoy building tools that turn raw data into actionable insights.
