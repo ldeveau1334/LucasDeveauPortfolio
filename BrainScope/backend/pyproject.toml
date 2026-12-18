@@ -1,0 +1,25 @@
+[project]
+name = "brainscope"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["fastapi>=0.168", "uvicorn>=0.58", "anthropic>=2.22", "pydantic>=2.14"]
+
+[project.optional-dependencies]
+dev = ["pytest>=9.2", "httpx>=0.29", "ruff>=0.17"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["brainscope"]
+
+[tool.setuptools.package-data]
+brainscope = ["data/*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110

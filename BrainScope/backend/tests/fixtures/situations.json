@@ -1,0 +1,10 @@
+{
+ "fearful_face": {"prompt": "A frightened face appears", "features": {"visual_input": 0.8, "faces": 1, "external_threat": 0.8}},
+ "suffocating": {"prompt": "Suffocating", "features": {"internal_threat": 1, "arousal": 1, "body_awareness": 0.8}},
+ "new_memory": {"prompt": "Meeting a place for the first time and taking it in", "features": {"memory_forming": 1, "visual_input": 0.7, "objects_seen": 0.4}},
+ "motor_skill": {"prompt": "Practising a motor skill", "features": {"movement": 0.7, "practised_skill": 0.9, "coordination": 0.8, "touch": 0.4, "visual_input": 0.5, "body_side": "right"}},
+ "focus": {"prompt": "Concentrating hard on a search", "features": {"focused_attention": 1, "visual_input": 0.7}},
+ "deep_sleep": {"prompt": "Deep, dreamless sleep", "features": {"state": "deep_sleep"}},
+ "rest": {"prompt": "Resting quietly", "features": {}},
+ "guitar": {"prompt": "Playing guitar while nervous", "features": {"movement": 0.8, "practised_skill": 0.8, "coordination": 0.9, "touch": 0.7, "sound": 0.7, "music": 0.9, "external_threat": 0.4, "arousal": 0.7, "focused_attention": 0.5, "body_awareness": 0.4, "body_side": "both"}}
+}

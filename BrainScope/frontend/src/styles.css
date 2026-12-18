@@ -1,0 +1,307 @@
+:root {
+  color-scheme: dark;
+  --ground: #11141d;
+  --panel: #1a1f2c;
+  --line: #333b50;
+  --text: #e8ebf3;
+  --muted: #a9b1c6;
+  --rise: #ff9a3d;
+  --fall: #6ca6ff;
+  font-family: system-ui, sans-serif;
+  line-height: 1.45;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--text);
+}
+
+.app {
+  display: grid;
+  grid-template-rows: auto auto minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 1fr);
+  height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+
+h1 {
+  font-size: 1.4rem;
+}
+
+h2 {
+  font-size: 1.05rem;
+  margin-bottom: 0.4rem;
+}
+
+h3 {
+  font-size: 1rem;
+}
+
+h4 {
+  font-size: 0.9rem;
+  margin-top: 0.7rem;
+}
+
+button,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 0.4rem 0.7rem;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  border-color: var(--muted);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+:focus-visible {
+  outline: 2px solid var(--rise);
+  outline-offset: 2px;
+}
+
+a {
+  color: #a9c8ff;
+}
+
+header {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) minmax(0, 1fr);
+  gap: 0.5rem 1.5rem;
+  padding: 0.8rem 1.2rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.entry {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0.25rem 0;
+}
+
+textarea {
+  flex: 1;
+  min-width: 0;
+  resize: none;
+}
+
+.primary {
+  background: var(--rise);
+  border-color: var(--rise);
+  color: #1b1206;
+  font-weight: 600;
+  min-width: 6rem;
+}
+
+.counter,
+.hint,
+label {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.counter.over {
+  color: #ff9c9c;
+}
+
+.examples {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  gap: 0.4rem;
+  font-size: 0.9rem;
+}
+
+.message {
+  grid-row: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  padding: 0.7rem 1.2rem;
+  background: #40262a;
+}
+
+.message.support {
+  background: #22374a;
+}
+
+main {
+  grid-row: 3;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 24rem;
+  min-height: 0;
+}
+
+.stage {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.canvas {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.canvas:focus-visible {
+  outline-offset: -3px;
+}
+
+.no-3d {
+  flex: 1;
+  padding: 2rem;
+  color: var(--muted);
+}
+
+.key {
+  display: flex;
+  gap: 1.2rem;
+  padding: 0.3rem 1.2rem;
+  font-size: 0.85rem;
+}
+
+.key .rise {
+  color: var(--rise);
+}
+
+.key .fall {
+  color: var(--fall);
+}
+
+.timeline {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.5rem 1.2rem 0.8rem;
+}
+
+.timeline button {
+  min-width: 5rem;
+}
+
+.timeline input {
+  flex: 1;
+  accent-color: var(--rise);
+}
+
+.timeline output {
+  min-width: 4.5rem;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+aside {
+  overflow-y: auto;
+  padding: 1rem 1.2rem;
+  border-left: 1px solid var(--line);
+  display: grid;
+  gap: 1.3rem;
+  align-content: start;
+}
+
+.title {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.regions {
+  margin: 0.5rem 0 0;
+  padding-left: 1.6rem;
+}
+
+.regions li {
+  margin-bottom: 0.3rem;
+}
+
+.regions button {
+  width: 100%;
+  text-align: left;
+  display: grid;
+  gap: 0.15rem;
+  padding: 0.35rem 0.6rem;
+}
+
+.regions button[aria-pressed='true'] {
+  border-color: var(--text);
+}
+
+.regions em {
+  color: var(--fall);
+  font-style: normal;
+}
+
+.numbers {
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.track {
+  height: 4px;
+  background: var(--line);
+  border-radius: 2px;
+}
+
+.bar {
+  display: block;
+  height: 100%;
+  border-radius: 2px;
+}
+
+.bar.rise {
+  background: var(--rise);
+}
+
+.bar.fall {
+  background: var(--fall);
+}
+
+select {
+  width: 100%;
+  margin-top: 0.25rem;
+}
+
+.details {
+  margin-top: 0.8rem;
+}
+
+.details ul {
+  margin: 0.3rem 0 0;
+  padding-left: 1.2rem;
+  font-size: 0.9rem;
+}
+
+footer {
+  grid-row: 4;
+  position: sticky;
+  bottom: 0;
+  padding: 0.5rem 1.2rem;
+  border-top: 1px solid var(--line);
+  background: var(--panel);
+  font-size: 0.85rem;
+}

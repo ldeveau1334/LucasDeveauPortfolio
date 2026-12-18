@@ -1,0 +1,266 @@
+{
+ "S1": {
+  "title": "Whole-brain network models review (Pathak et al., 2022)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9180729"
+ },
+ "S2": {
+  "title": "Fear conditioning meta-analysis (Fullana et al., 2016)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26122585/"
+ },
+ "S3": {
+  "title": "Fear and panic with bilateral amygdala damage (Feinstein et al., 2013)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3739474"
+ },
+ "S4": {
+  "title": "Reading meta-analysis of 40 studies (Martin et al., 2015)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4950303"
+ },
+ "S5": {
+  "title": "Dual-stream speech model (Hickok, 2012)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3468690"
+ },
+ "S6": {
+  "title": "Anatomy of aphasia revisited (Fridriksson et al., 2018)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5837461/"
+ },
+ "S7": {
+  "title": "Working memory meta-analysis (Rottschy et al., 2012)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3288533"
+ },
+ "S8": {
+  "title": "Number and calculation meta-analyses (Arsalidou and Taylor, 2011)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/20946958/"
+ },
+ "S9": {
+  "title": "Experimental pain meta-analysis (Xu et al., 2020)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7755074"
+ },
+ "S10": {
+  "title": "Imagery, observation and execution meta-analysis (Hardwick et al., 2018)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30098990/"
+ },
+ "S11": {
+  "title": "Reward anticipation meta-analysis (Gu et al., 2019)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7250476"
+ },
+ "S12": {
+  "title": "Basal ganglia pathways (Dunovan and Verstynen, 2016)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4805593"
+ },
+ "S13": {
+  "title": "Scene perception (Epstein and Baker, 2019)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6989029"
+ },
+ "S14": {
+  "title": "The brain's default network (Buckner et al., 2008)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/18400922/"
+ },
+ "S15": {
+  "title": "Theory of mind meta-analysis (Schurz et al., 2014)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24486722/"
+ },
+ "S16": {
+  "title": "Music-evoked emotion meta-analysis (Koelsch, 2020)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/32898679/"
+ },
+ "S17": {
+  "title": "Word and face processing after brain damage (Behrmann and Plaut, 2014)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/23250954/"
+ },
+ "S18": {
+  "title": "Olfactory cortex meta-analysis (Seubert et al., 2013)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/23103688/"
+ },
+ "S19": {
+  "title": "Taste cortex meta-analysis (Veldhuizen et al., 2011)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3123671"
+ },
+ "S20": {
+  "title": "Stopping and the subthalamic nucleus (Aron and Poldrack, 2006)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16510720/"
+ },
+ "S21": {
+  "title": "Reappraisal meta-analysis (Buhle et al., 2014)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4193464"
+ },
+ "S22": {
+  "title": "Dreaming and the brain (Nir and Tononi, 2010)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2814941"
+ },
+ "S23a": {
+  "title": "Motion blindness systematic review (Browne et al., 2025)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11847689"
+ },
+ "S23b": {
+  "title": "Blindsight review (Ajina and Bridge, 2016)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5493986"
+ },
+ "S24": {
+  "title": "Food-cue meta-analyses (Huerta et al., 2014)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4007379"
+ },
+ "S25": {
+  "title": "The legacy of patient H.M. (Squire, 2009)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2649674"
+ },
+ "S26": {
+  "title": "Brainstem modulation of cortical activity (van den Brink et al., 2019)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6794422"
+ },
+ "S27": {
+  "title": "Timescales across primate cortex (Murray et al., 2014)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4241138"
+ },
+ "S28": {
+  "title": "Timescales across the human brain (Raut et al., 2020)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7456098"
+ },
+ "S29": {
+  "title": "Atlas of brain signal delays (Lemaréchal et al., 2022)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9166555"
+ },
+ "S30": {
+  "title": "Large-scale primate cortex model (Chaudhuri et al., 2015)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4630024"
+ },
+ "S31": {
+  "title": "Connection probabilities in human cortex (Trebaul et al., 2018)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6150949"
+ },
+ "S32": {
+  "title": "Motor cortex in performed and imagined movement (Porro et al., 1996)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/8922425/"
+ },
+ "S33": {
+  "title": "Effect sizes supplement to Scanning the Horizon (Poldrack et al., 2017)",
+  "url": "https://www.biorxiv.org/highwire/filestream/16792/field_highwire_adjunct_files/0/059188-1.pdf"
+ },
+ "S34": {
+  "title": "Emotional faces meta-analysis (Fusar-Poli et al., 2009)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19949718/"
+ },
+ "S35": {
+  "title": "Threat distance and the periaqueductal gray (Mobbs et al., 2007)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2648508"
+ },
+ "S36": {
+  "title": "Twenty years of speech and reading imaging (Price, 2012)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3398395"
+ },
+ "S37": {
+  "title": "Finger-tapping meta-analysis (Witt et al., 2008)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/18511305/"
+ },
+ "S38": {
+  "title": "The fusiform face area (Kanwisher et al., 1997)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9151747/"
+ },
+ "S39": {
+  "title": "Memory, navigation and theory of mind meta-analysis (Spreng et al., 2009)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/18510452/"
+ },
+ "S40": {
+  "title": "Brain activity in REM sleep (Maquet et al., 1996)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/8774879/"
+ },
+ "S41": {
+  "title": "Motion and colour areas in human cortex (Zeki et al., 1991)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2002358/"
+ },
+ "S42": {
+  "title": "Food pictures and hunger meta-analysis (van der Laan et al., 2011)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21111829/"
+ },
+ "S43": {
+  "title": "Visual response onsets in human cortex",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6482330"
+ },
+ "S44": {
+  "title": "Timing of face-selective activity",
+  "url": "https://elifesciences.org/articles/109640"
+ },
+ "S45": {
+  "title": "A fast pathway for fear in the amygdala (Méndez-Bértolo et al., 2016)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27294508/"
+ },
+ "S46": {
+  "title": "The amygdala and the experience of fear (Feinstein et al., 2011)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3030206"
+ },
+ "S47": {
+  "title": "Causal role of the word area in reading (Gaillard et al., 2006)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16630832/"
+ },
+ "S48": {
+  "title": "Broca's area and long-term speech outcome (Gajardo-Vidal et al., 2021)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8041045"
+ },
+ "S49": {
+  "title": "Subthalamic surgery and stopping (Obeso et al., 2014)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24657985/"
+ },
+ "S50": {
+  "title": "Right frontal damage and stopping (Choo et al., 2022)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9803357"
+ },
+ "S51": {
+  "title": "Attention systems review (Vossel et al., 2014)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4107817"
+ },
+ "S52": {
+  "title": "The angular gyrus (Seghier, 2013)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4107834"
+ },
+ "S53": {
+  "title": "Semantic cognition (Lambon Ralph et al., 2017)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27881854/"
+ },
+ "S54": {
+  "title": "Subjective value meta-analysis (Bartra et al., 2013)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3756836"
+ },
+ "S55": {
+  "title": "Functional map of the cerebellum (King et al., 2019)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8312478"
+ },
+ "S56": {
+  "title": "Insula network model (Menon and Uddin, 2010)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2899886"
+ },
+ "S57": {
+  "title": "The object-selective cortex (Grill-Spector et al., 2001)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11322983/"
+ },
+ "S58": {
+  "title": "The thalamus as a hub (Hwang et al., 2017)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28450543/"
+ },
+ "S59": {
+  "title": "Hypothalamus, sleep and waking (Saper et al., 2005)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16251950/"
+ },
+ "S60": {
+  "title": "Dopamine and reward prediction (Schultz, 2016)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4826767"
+ },
+ "S61": {
+  "title": "Locus coeruleus and gain (Aston-Jones and Cohen, 2005)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16022602/"
+ },
+ "S62": {
+  "title": "Cortex to striatum wiring (Haber, 2016)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4826773"
+ },
+ "S63": {
+  "title": "Amygdala and prefrontal coupling meta-analysis (Berboth and Morawetz, 2021)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/33516732/"
+ },
+ "S64": {
+  "title": "The posterior cingulate (Leech and Sharp, 2014)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3891440"
+ },
+ "S65": {
+  "title": "Neuromodulation in large-scale models (Shine et al., 2021)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/33958801/"
+ }
+}

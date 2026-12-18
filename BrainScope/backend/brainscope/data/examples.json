@@ -1,0 +1,8 @@
+{
+ "snake": {"prompt": "A snake appears at your feet", "features": {"visual_input": 0.9, "visual_motion": 0.4, "objects_seen": 0.9, "external_threat": 1, "surprise": 0.9, "arousal": 0.9}},
+ "reading": {"prompt": "Reading a book silently", "features": {"visual_input": 0.8, "written_words": 1, "language_meaning": 0.8, "focused_attention": 0.4}},
+ "song": {"prompt": "Enjoying a favourite song", "features": {"sound": 0.9, "music": 1, "reward_received": 0.8}},
+ "birthday": {"prompt": "Remembering your last birthday", "features": {"memory_recall": 1, "self_reflection": 0.6, "imagination": 0.5}},
+ "finger_tapping": {"prompt": "Tapping your right-hand fingers", "features": {"movement": 0.8, "touch": 0.5, "coordination": 0.4, "body_side": "right"}},
+ "hungry": {"prompt": "Seeing food while very hungry", "features": {"visual_input": 0.8, "objects_seen": 1, "hunger": 1, "reward_expected": 0.5}}
+}
